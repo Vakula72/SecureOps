@@ -13,7 +13,7 @@ To get a copy of this project up and running on your local machine, follow these
 3. Use the following command to clone the repository:
 
    ```bash
-   git clone https://github.com/Puneet902/SecureOps---Chrome-Extension-for-Website-Locking-and-Security.git
+   [git clone https://github.com/Vakula72/SecureOps.git]
    ```
 4. Navigate into the cloned directory:
 
